@@ -1,0 +1,21 @@
+@import "tailwindcss";
+
+:root {
+  --color-cream: #fef7f5;
+  --color-blush: #fce8e6;
+  --color-rose: #e8a0a8;
+  --color-rose-deep: #c76b7a;
+  --color-gold: #c9a227;
+  --color-gold-light: #e8d48a;
+  --color-charcoal: #2d2a32;
+  --color-ink: #1a1820;
+}
+
+* {
+  font-family: "Google Sans", sans-serif;
+  font-optical-sizing: auto;
+}
+
+html {
+  scroll-behavior: smooth;
+}
